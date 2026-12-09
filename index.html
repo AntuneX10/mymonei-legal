@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MyMonei — Privacidad, Términos y Eliminación de Cuenta</title>
+  <style>
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background: #F8FAFC;
+      color: #334155;
+      line-height: 1.65;
+    }
+    header {
+      background: #12172A;
+      color: #FFFFFF;
+      padding: 32px 20px 26px;
+      text-align: center;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: -0.3px;
+    }
+    .dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 999px;
+      background: #10B981;
+      display: inline-block;
+    }
+    .subtitle {
+      margin: 6px 0 0;
+      font-size: 14px;
+      color: #94A3B8;
+    }
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: #FFFFFF;
+      border-bottom: 1px solid #E2E8F0;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding: 12px 16px;
+    }
+    nav a {
+      text-decoration: none;
+      color: #0F172A;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: #F1F5F9;
+      transition: background 0.15s, color 0.15s;
+    }
+    nav a:hover {
+      background: #10B981;
+      color: #FFFFFF;
+    }
+    main {
+      max-width: 820px;
+      margin: 28px auto 60px;
+      padding: 0 18px;
+    }
+    section {
+      background: #FFFFFF;
+      border: 1px solid #E2E8F0;
+      border-radius: 22px;
+      padding: 28px 26px;
+      margin-bottom: 24px;
+      scroll-margin-top: 72px;
+    }
+    .badge {
+      display: inline-block;
+      background: #ECFDF5;
+      color: #059669;
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    h1, h2 {
+      margin: 0 0 10px;
+      color: #0F172A;
+      font-size: 22px;
+      font-weight: 800;
+    }
+    h3 {
+      margin: 22px 0 8px;
+      color: #0F172A;
+      font-size: 15px;
+      font-weight: 700;
+    }
+    p { margin: 0 0 12px; font-size: 14.5px; }
+    ul { margin: 0 0 14px; padding-left: 20px; }
+    li { margin-bottom: 6px; font-size: 14.5px; }
+    .meta {
+      font-size: 12.5px;
+      color: #64748B;
+      margin-bottom: 18px;
+    }
+    .highlight {
+      background: #ECFDF5;
+      border: 1px solid #A7F3D0;
+      border-radius: 14px;
+      padding: 14px 16px;
+      color: #065F46;
+      font-size: 14px;
+      margin: 14px 0;
+    }
+    .danger-box {
+      background: #FEF2F2;
+      border: 1px solid #FECACA;
+      border-radius: 14px;
+      padding: 14px 16px;
+      color: #991B1B;
+      font-size: 14px;
+      margin: 14px 0;
+    }
+    a.mail {
+      color: #059669;
+      font-weight: 700;
+      text-decoration: none;
+    }
+    a.mail:hover { text-decoration: underline; }
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: #94A3B8;
+      font-size: 12.5px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand"><span class="dot"></span> MyMonei</div>
+    <p class="subtitle">Centro Legal • Privacidad, Términos de Uso y Control de tus Datos</p>
+  </header>
+
+  <nav>
+    <a href="#privacidad">Política de Privacidad</a>
+    <a href="#terminos">Términos y Condiciones</a>
+    <a href="#eliminar-cuenta">Eliminar Cuenta y Datos</a>
+  </nav>
+
+  <main>
+    <!-- 1. POLÍTICA DE PRIVACIDAD -->
+    <section id="privacidad">
+      <span class="badge">Privacidad</span>
+      <h1>Política de Privacidad de MyMonei</h1>
+      <p class="meta">Última actualización: diciembre de 2026 • Responsable: El equipo de MyMonei</p>
+
+      <p>
+        En <strong>MyMonei</strong> respetamos tu privacidad y protegemos tu información financiera personal.
+        Esta Política de Privacidad explica qué datos recopilamos, cómo los utilizamos y qué opciones tienes
+        para controlarlos al usar la aplicación móvil <strong>MyMonei</strong>.
+      </p>
+
+      <div class="highlight">
+        <strong>Compromiso clave:</strong> MyMonei <strong>nunca</strong> te pedirá contraseñas de tu banco,
+        números completos de tarjeta, NIP ni códigos CVV. Tampoco vendemos ni rentamos tu información personal
+        o financiera a terceros.
+      </div>
+
+      <h3>1. Datos que recopilamos</h3>
+      <ul>
+        <li>
+          <strong>Datos de cuenta:</strong> tu correo electrónico y contraseña cifrada (gestionados mediante
+          <strong>Supabase Auth</strong>) para sincronizar y respaldar tu información en la nube.
+        </li>
+        <li>
+          <strong>Registros financieros ingresados por ti:</strong> nombres de cuentas/tarjetas, saldos,
+          días de corte y pago, movimientos (gastos, ingresos, transferencias), categorías, presupuestos,
+          compras a Meses Sin Intereses (MSI), préstamos, metas de ahorro y gastos recurrentes.
+        </li>
+        <li>
+          <strong>Cámara y galería (Escáner de tickets con IA):</strong> únicamente cuando decides usar la
+          función de escaneo de tickets, la fotografía seleccionada se envía de forma cifrada a través de
+          nuestro servidor seguro en Supabase hacia <strong>Google Gemini API</strong> para extraer datos
+          como comercio, monto y fecha. <strong>No almacenamos las fotografías de tus tickets</strong> en
+          nuestros servidores; solo guardamos un conteo técnico de uso para aplicar los límites de tu plan.
+        </li>
+        <li>
+          <strong>Datos locales en tu dispositivo:</strong> copia local cifrada por el sistema operativo
+          para permitir el uso sin internet, horarios de recordatorios locales y estado de activación del
+          bloqueo biométrico. <strong>MyMonei nunca accede ni recibe tu huella dactilar o FaceID</strong>;
+          la autenticación biométrica es manejada al 100% por Android o iOS.
+        </li>
+        <li>
+          <strong>Suscripciones, referidos y comentarios:</strong> estado de tu plan (Gratis o MyMonei Pro),
+          código de referido y comentarios voluntarios que nos envíes desde el módulo de soporte o pruebas Beta.
+          Los pagos se procesan exclusivamente mediante <strong>Google Play</strong> o <strong>Apple App Store</strong>
+          a través de <strong>RevenueCat</strong>; nosotros nunca vemos ni guardamos los datos de tu tarjeta bancaria.
+        </li>
+      </ul>
+
+      <h3>2. Finalidad del tratamiento</h3>
+      <ul>
+        <li>Proporcionar las funciones principales de control de gastos, tarjetas, presupuestos, ahorros y respaldo en la nube.</li>
+        <li>Sincronizar tus datos entre tus dispositivos y operar sin conexión a internet.</li>
+        <li>Leer tickets de compra mediante inteligencia artificial únicamente cuando tú lo solicitas.</li>
+        <li>Programar recordatorios locales en tu teléfono y gestionar suscripciones Pro y recompensas de referidos.</li>
+        <li>Atender solicitudes de soporte técnico y mejorar la estabilidad de la aplicación.</li>
+      </ul>
+
+      <h3>3. Proveedores de infraestructura</h3>
+      <p>Para operar de forma segura, MyMonei utiliza servicios de terceros confiables bajo estándares de cifrado HTTPS/TLS:</p>
+      <ul>
+        <li><strong>Supabase:</strong> autenticación, base de datos protegida con aislamiento por usuario (Row Level Security) y funciones seguras en la nube.</li>
+        <li><strong>Google Gemini API:</strong> procesamiento temporal y automatizado del texto de tickets de compra.</li>
+        <li><strong>RevenueCat, Google Play y Apple App Store:</strong> validación de suscripciones y pagos.</li>
+      </ul>
+
+      <h3>4. Seguridad y conservación</h3>
+      <p>
+        Toda comunicación entre la aplicación y nuestros servidores viaja cifrada (HTTPS/TLS). Conservamos tus
+        datos únicamente mientras mantengas tu cuenta activa o hasta que solicites su eliminación.
+      </p>
+
+      <h3>5. Tus derechos de privacidad (ARCO y normativa aplicable)</h3>
+      <p>
+        Puedes acceder, exportar (en formato CSV), rectificar o eliminar tus datos en cualquier momento.
+        Para ejercer tus derechos de acceso, rectificación, cancelación u oposición, escríbenos a
+        <a class="mail" href="mailto:soporte.mymonei@gmail.com">soporte.mymonei@gmail.com</a>.
+      </p>
+
+      <h3>6. Menores de edad</h3>
+      <p>
+        MyMonei está dirigida a personas mayores de 18 años (o mayoría de edad legal en su país). No recopilamos
+        intencionalmente datos de menores de edad.
+      </p>
+
+      <h3>7. Cambios a esta política</h3>
+      <p>
+        Podemos actualizar esta Política de Privacidad para reflejar mejoras o requisitos legales. La versión
+        vigente siempre estará publicada en esta misma página con su fecha de actualización.
+      </p>
+    </section>
+
+    <!-- 2. TÉRMINOS Y CONDICIONES -->
+    <section id="terminos">
+      <span class="badge">Términos de Uso</span>
+      <h2>Términos y Condiciones de Uso</h2>
+      <p class="meta">Última actualización: diciembre de 2026 • Titular: El equipo de MyMonei</p>
+
+      <p>
+        Al descargar, registrarte o utilizar <strong>MyMonei</strong>, aceptas estos Términos y Condiciones.
+        Si no estás de acuerdo con alguno de ellos, te pedimos no utilizar la aplicación.
+      </p>
+
+      <h3>1. Naturaleza informativa de la aplicación</h3>
+      <p>
+        MyMonei es una herramienta digital de apoyo para la organización de finanzas personales.
+        <strong>No es una entidad bancaria, institución financiera ni sustituye asesoría contable, fiscal,
+        legal o de inversión profesional.</strong> La exactitud de los saldos, fechas de corte y presupuestos
+        depende de los registros ingresados y verificados por cada usuario.
+      </p>
+
+      <h3>2. Cuenta de usuario y uso adecuado</h3>
+      <ul>
+        <li>Eres responsable de resguardar la confidencialidad de tu correo y contraseña.</li>
+        <li>Te comprometes a usar MyMonei de forma lícita, sin intentar vulnerar la seguridad, automatizar consultas abusivas ni manipular el sistema de referidos.</li>
+      </ul>
+
+      <h3>3. Plan Gratuito y Suscripción MyMonei Pro</h3>
+      <ul>
+        <li>MyMonei ofrece un plan gratuito con límites establecidos en la app y una suscripción opcional <strong>MyMonei Pro</strong> (mensual o anual) que desbloquea funciones avanzadas.</li>
+        <li>Los precios, impuestos aplicables, pruebas gratuitas, renovaciones automáticas, cancelaciones y reembolsos se gestionan directamente a través de tu cuenta de <strong>Google Play</strong> (Android) o <strong>Apple App Store</strong> (iOS).</li>
+        <li>Puedes cancelar la renovación automática en cualquier momento desde la sección de Suscripciones de tu tienda de aplicaciones antes del cierre del periodo vigente.</li>
+      </ul>
+
+      <h3>4. Escáner de tickets con Inteligencia Artificial</h3>
+      <p>
+        La lectura automática de tickets mediante IA busca agilizar el registro, pero puede contener errores
+        de interpretación (por ejemplo, por tickets borrosos o arrugados). Siempre debes revisar el monto,
+        fecha y cuenta antes de guardar el movimiento.
+      </p>
+
+      <h3>5. Programa de Referidos</h3>
+      <p>
+        El programa de referidos otorga beneficios sujetos a validación antifraude. No está permitido
+        autoreferirse, crear cuentas múltiples o intercambiar códigos de forma circular. Los días Pro de
+        recompensa para quien invita se acreditan únicamente cuando los usuarios invitados completan un
+        <strong>pago real</strong> de suscripción Pro (excluyendo periodos de prueba gratuita).
+      </p>
+
+      <h3>6. Disponibilidad y limitación de responsabilidad</h3>
+      <p>
+        Trabajamos continuamente para mantener MyMonei rápida y confiable, incluyendo soporte sin internet;
+        sin embargo, el servicio se ofrece "tal cual" y El equipo de MyMonei no será responsable por pérdidas
+        económicas derivadas de decisiones financieras del usuario, recargos bancarios por olvido de pagos
+        o interrupciones temporales de terceros.
+      </p>
+
+      <h3>7. Contacto</h3>
+      <p>
+        Si tienes dudas sobre estos Términos y Condiciones, contáctanos en
+        <a class="mail" href="mailto:soporte.mymonei@gmail.com">soporte.mymonei@gmail.com</a>.
+      </p>
+    </section>
+
+    <!-- 3. ELIMINACIÓN DE CUENTA Y DATOS -->
+    <section id="eliminar-cuenta">
+      <span class="badge">Control de Datos</span>
+      <h2>Eliminación de Cuenta y Datos en MyMonei</h2>
+      <p class="meta">Cumplimiento de transparencia y control total sobre tu información</p>
+
+      <p>Tienes dos opciones sencillas para borrar tu información de MyMonei en cualquier momento:</p>
+
+      <h3>Opción 1: Borrar tus registros financieros desde la app (conservando tu cuenta)</h3>
+      <p>
+        Dentro de la app ve a <strong>Ajustes → Datos y reinicio → Reiniciar toda la app (Borrón y cuenta nueva)</strong>.
+        Esto eliminará de inmediato tus cuentas, tarjetas, movimientos, compras a MSI, préstamos, metas de ahorro
+        y copia local sin internet.
+      </p>
+
+      <h3>Opción 2: Eliminar permanentemente tu cuenta completa y correo</h3>
+      <div class="danger-box">
+        Para eliminar definitivamente tu usuario de autenticación y todos los datos asociados en nuestros
+        servidores, envía un correo desde la dirección registrada a
+        <a class="mail" href="mailto:soporte.mymonei@gmail.com">soporte.mymonei@gmail.com</a>
+        con el asunto: <strong>"Eliminar mi cuenta MyMonei"</strong>.
+      </div>
+      <ul>
+        <li><strong>Qué se elimina:</strong> tu perfil de usuario, correo registrado, cuentas, movimientos, tarjetas, MSI, préstamos, metas de ahorro, gastos recurrentes, historial de escaneos y comentarios Beta.</li>
+        <li><strong>Plazo de atención:</strong> máximo <strong>7 días hábiles</strong>, tras los cuales recibirás un correo de confirmación.</li>
+        <li><strong>Suscripciones activas:</strong> eliminar tu cuenta en MyMonei no cancela automáticamente una suscripción activa en Google Play o App Store; recuerda cancelarla también desde los ajustes de tu tienda para evitar renovaciones futuras.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 MyMonei • El equipo de MyMonei • Contacto: soporte.mymonei@gmail.com
+  </footer>
+</body>
+</html>
